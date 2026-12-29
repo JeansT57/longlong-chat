@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>龙龙聊天</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="phone">
+  <header>
+    <div class="avatar">龙</div>
+    <div class="title-wrap">
+      <div class="name">龙龙</div>
+      <div class="sub" id="status">连接中…</div>
+    </div>
+    <nav>
+      <button id="tab-chat" class="tab active">聊天</button>
+      <button id="tab-moments" class="tab">朋友圈</button>
+    </nav>
+  </header>
+
+  <main id="view-chat">
+    <div id="messages"></div>
+    <div id="typing" class="typing hidden"><span></span><span></span><span></span></div>
+    <form id="composer">
+      <input id="input" placeholder="iMessage" autocomplete="off">
+      <button type="submit" aria-label="发送">↑</button>
+    </form>
+  </main>
+
+  <main id="view-moments" class="hidden">
+    <form id="moment-form">
+      <textarea id="moment-input" placeholder="分享今天的日常…" rows="2"></textarea>
+      <button type="submit">发表</button>
+    </form>
+    <div id="moments"></div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
